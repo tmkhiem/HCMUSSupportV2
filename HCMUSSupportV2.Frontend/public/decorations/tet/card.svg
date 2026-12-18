@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" width="200" height="120">
+  <title>Tết Nguyên Đán – card accent</title>
+  <defs>
+    <g id="tet-card-mai">
+      <g fill="#FFD23F" stroke="#F2A900" stroke-width="1">
+        <ellipse cy="-9" rx="7" ry="9.5"/>
+        <ellipse cy="-9" rx="7" ry="9.5" transform="rotate(72)"/>
+        <ellipse cy="-9" rx="7" ry="9.5" transform="rotate(144)"/>
+        <ellipse cy="-9" rx="7" ry="9.5" transform="rotate(216)"/>
+        <ellipse cy="-9" rx="7" ry="9.5" transform="rotate(288)"/>
+      </g>
+      <circle r="4.5" fill="#F28C00"/>
+    </g>
+  </defs>
+  <path d="M0 120 C 60 110, 100 70, 150 60 C 175 55, 190 40, 200 30 L200 120 Z" fill="#FFE0B8" opacity="0.9"/>
+  <path d="M60 120 C 110 112, 150 96, 200 80 L200 120 Z" fill="#FFC9A0" opacity="0.7"/>
+  <path d="M200 50 C 180 64, 160 74, 140 96" fill="none" stroke="#6B3E26" stroke-width="3" stroke-linecap="round"/>
+  <use href="#tet-card-mai" transform="translate(178 64) scale(0.9)"/>
+  <use href="#tet-card-mai" transform="translate(148 88)"/>
+  <ellipse cx="164" cy="80" rx="3.5" ry="5" fill="#FFC21A" stroke="#E39A00"/>
+</svg>

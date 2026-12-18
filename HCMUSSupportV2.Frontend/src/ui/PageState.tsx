@@ -2,8 +2,10 @@ import Alert from '@mui/material/Alert'
 import Box from '@mui/material/Box'
 import Button from '@mui/material/Button'
 import CircularProgress from '@mui/material/CircularProgress'
+import Stack from '@mui/material/Stack'
 import Typography from '@mui/material/Typography'
 import type { ReactNode } from 'react'
+import { Decoration } from './decorations'
 import { errorMessage } from './errorMessage'
 
 export interface PageStateProps {
@@ -56,6 +58,13 @@ export default function PageState({
       </Box>
     )
   }
-  if (empty) return <Typography color="text.secondary">{emptyMessage}</Typography>
+  if (empty) {
+    return (
+      <Stack direction="row" spacing={1.5} sx={{ alignItems: 'center' }}>
+        <Decoration slot="motif-1" sx={{ width: 32, height: 32, flexShrink: 0 }} />
+        <Typography color="text.secondary">{emptyMessage}</Typography>
+      </Stack>
+    )
+  }
   return <>{children}</>
 }

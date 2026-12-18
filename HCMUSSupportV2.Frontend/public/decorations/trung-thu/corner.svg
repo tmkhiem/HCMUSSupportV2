@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280">
+  <title>Trung thu – sidebar corner</title>
+  <defs>
+    <path id="tt-corner-spark" d="M0 -6 L1.5 -1.5 L6 0 L1.5 1.5 L0 6 L-1.5 1.5 L-6 0 L-1.5 -1.5 Z" fill="#F4B400"/>
+    <polygon id="tt-corner-star" points="0,-46 12.2,-16.7 43.7,-14.2 19.7,6.4 27,37.2 0,20.7 -27,37.2 -19.7,6.4 -43.7,-14.2 -12.2,-16.7"/>
+  </defs>
+  <path d="M0 280 L0 160 C 60 140, 120 180, 180 196 C 230 208, 260 240, 280 280 Z" fill="#E4DEFF"/>
+  <path d="M0 280 L0 220 C 70 206, 140 236, 220 280 Z" fill="#CFC6FA"/>
+  <!-- crescent moon -->
+  <path d="M220 40 a34 34 0 1 0 30 50 a28 28 0 1 1 -30 -50 z" fill="#FFDF85"/>
+  <use href="#tt-corner-spark" transform="translate(170 50)"/>
+  <use href="#tt-corner-spark" transform="translate(250 140) scale(0.7)"/>
+  <use href="#tt-corner-spark" transform="translate(40 120) scale(0.8)"/>
+  <!-- star lantern -->
+  <line x1="30" y1="280" x2="90" y2="96" stroke="#7A4A2E" stroke-width="4" stroke-linecap="round"/>
+  <line x1="90" y1="96" x2="120" y2="128" stroke="#7A4A2E" stroke-width="2"/>
+  <g transform="translate(120 160) scale(0.7)">
+    <use href="#tt-corner-star" fill="#FF8A3D" stroke="#E8442E" stroke-width="4" stroke-linejoin="round"/>
+    <use href="#tt-corner-star" transform="scale(0.55)" fill="#FFC24B"/>
+    <g stroke="#E8442E" stroke-width="3" stroke-linecap="round">
+      <line x1="27" y1="37" x2="30" y2="62"/><line x1="-27" y1="37" x2="-30" y2="62"/>
+    </g>
+  </g>
+</svg>

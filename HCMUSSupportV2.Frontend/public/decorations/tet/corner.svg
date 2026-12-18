@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280">
+  <title>Tết Nguyên Đán – sidebar corner</title>
+  <defs>
+    <g id="tet-corner-mai">
+      <g fill="#FFD23F" stroke="#F2A900" stroke-width="1">
+        <ellipse cy="-9" rx="7" ry="9.5"/>
+        <ellipse cy="-9" rx="7" ry="9.5" transform="rotate(72)"/>
+        <ellipse cy="-9" rx="7" ry="9.5" transform="rotate(144)"/>
+        <ellipse cy="-9" rx="7" ry="9.5" transform="rotate(216)"/>
+        <ellipse cy="-9" rx="7" ry="9.5" transform="rotate(288)"/>
+      </g>
+      <circle r="4.5" fill="#F28C00"/>
+    </g>
+    <ellipse id="tet-corner-bud" rx="4" ry="5.5" fill="#FFC21A" stroke="#E39A00" stroke-width="1"/>
+  </defs>
+  <path d="M0 280 L0 170 C 60 150, 120 190, 180 200 C 230 210, 260 240, 280 280 Z" fill="#FFE0B8"/>
+  <path d="M0 280 L0 220 C 70 210, 140 240, 220 280 Z" fill="#FFC9A0"/>
+  <g fill="none" stroke="#6B3E26" stroke-linecap="round">
+    <path d="M40 280 C 50 220, 90 170, 120 120 C 140 90, 160 70, 190 50" stroke-width="7"/>
+    <path d="M95 160 C 60 140, 50 110, 40 90" stroke-width="4"/>
+    <path d="M132 104 C 170 110, 200 100, 225 80" stroke-width="4"/>
+  </g>
+  <use href="#tet-corner-mai" transform="translate(190 50) scale(1.1)"/>
+  <use href="#tet-corner-mai" transform="translate(150 84)"/>
+  <use href="#tet-corner-mai" transform="translate(224 80) scale(0.9)"/>
+  <use href="#tet-corner-mai" transform="translate(178 104)"/>
+  <use href="#tet-corner-mai" transform="translate(40 90) scale(1.1)"/>
+  <use href="#tet-corner-mai" transform="translate(62 128)"/>
+  <use href="#tet-corner-mai" transform="translate(104 140) scale(0.9)"/>
+  <use href="#tet-corner-bud" transform="translate(120 110) rotate(20)"/>
+  <use href="#tet-corner-bud" transform="translate(52 108) rotate(-25)"/>
+  <use href="#tet-corner-bud" transform="translate(206 92)"/>
+  <g transform="translate(200 214) rotate(10)">
+    <rect x="-20" y="-27" width="40" height="54" rx="6" fill="#D7263D"/>
+    <path d="M-20 -20 L0 -4 L20 -20" fill="none" stroke="#A51C30" stroke-width="2"/>
+    <circle cy="2" r="8" fill="#F4B400"/>
+  </g>
+</svg>

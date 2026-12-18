@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Trung thu – bánh trung thu</title>
+  <g transform="translate(32 32) scale(0.78)">
+    <g fill="#C97E22">
+      <circle cy="-30" r="8"/><circle cx="21" cy="-21" r="8"/><circle cx="30" r="8"/><circle cx="21" cy="21" r="8"/>
+      <circle cy="30" r="8"/><circle cx="-21" cy="21" r="8"/><circle cx="-30" r="8"/><circle cx="-21" cy="-21" r="8"/>
+    </g>
+    <circle r="31" fill="#D9902F"/>
+    <circle r="22" fill="#E8A94A"/>
+    <g fill="none" stroke="#C97E22" stroke-width="2.5" stroke-linecap="round">
+      <path d="M0 -12 C 8 -6, 8 6, 0 12 C -8 6, -8 -6, 0 -12 Z"/>
+      <path d="M-12 0 C -6 -8, 6 -8, 12 0 C 6 8, -6 8, -12 0 Z"/>
+    </g>
+  </g>
+</svg>

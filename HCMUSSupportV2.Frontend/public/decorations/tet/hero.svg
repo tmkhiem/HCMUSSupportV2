@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320">
+  <title>Tết Nguyên Đán – hero</title>
+  <defs>
+    <linearGradient id="tet-hero-fade" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.4" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="tet-hero-mask"><rect width="960" height="320" fill="url(#tet-hero-fade)"/></mask>
+    <linearGradient id="tet-hero-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF4D6"/>
+      <stop offset="1" stop-color="#FFE0B8"/>
+    </linearGradient>
+    <g id="tet-hero-mai">
+      <g fill="#FFD23F" stroke="#F2A900" stroke-width="1">
+        <ellipse cy="-9" rx="7" ry="9.5"/>
+        <ellipse cy="-9" rx="7" ry="9.5" transform="rotate(72)"/>
+        <ellipse cy="-9" rx="7" ry="9.5" transform="rotate(144)"/>
+        <ellipse cy="-9" rx="7" ry="9.5" transform="rotate(216)"/>
+        <ellipse cy="-9" rx="7" ry="9.5" transform="rotate(288)"/>
+      </g>
+      <circle r="4.5" fill="#F28C00"/>
+      <g fill="#C0392B">
+        <circle cy="-7" r="1.3"/><circle cx="6.6" cy="-2.2" r="1.3"/><circle cx="4.1" cy="5.7" r="1.3"/>
+        <circle cx="-4.1" cy="5.7" r="1.3"/><circle cx="-6.6" cy="-2.2" r="1.3"/>
+      </g>
+    </g>
+    <ellipse id="tet-hero-bud" rx="4" ry="5.5" fill="#FFC21A" stroke="#E39A00" stroke-width="1"/>
+    <g id="tet-hero-lantern">
+      <rect x="-14" y="0" width="28" height="8" rx="2" fill="#F4B400"/>
+      <ellipse cy="38" rx="34" ry="32" fill="#D7263D"/>
+      <g fill="none" stroke="#A51C30" stroke-width="2">
+        <ellipse cy="38" rx="20" ry="32"/>
+        <ellipse cy="38" rx="7" ry="32"/>
+      </g>
+      <ellipse cx="-16" cy="28" rx="5" ry="12" fill="#fff" opacity="0.25"/>
+      <rect x="-14" y="68" width="28" height="8" rx="2" fill="#F4B400"/>
+      <circle cy="82" r="4" fill="#F4B400"/>
+      <g stroke="#F4B400" stroke-width="2.5" stroke-linecap="round">
+        <line x1="-5" y1="84" x2="-7" y2="112"/>
+        <line x1="0" y1="85" x2="0" y2="116"/>
+        <line x1="5" y1="84" x2="7" y2="112"/>
+      </g>
+    </g>
+    <g id="tet-hero-envelope">
+      <rect x="-22" y="-30" width="44" height="60" rx="6" fill="#D7263D"/>
+      <path d="M-22 -22 L0 -4 L22 -22" fill="none" stroke="#A51C30" stroke-width="2"/>
+      <circle cy="2" r="9" fill="#F4B400"/>
+      <circle cy="2" r="4.5" fill="none" stroke="#D7263D" stroke-width="1.5"/>
+    </g>
+  </defs>
+
+  <!-- background, faded on the left so it sits behind page titles -->
+  <g mask="url(#tet-hero-mask)">
+    <path d="M300 320 C 340 200, 420 120, 560 90 C 680 60, 760 0, 960 0 L960 320 Z" fill="url(#tet-hero-sky)"/>
+    <circle cx="780" cy="150" r="110" fill="#FFD98A" opacity="0.5"/>
+    <path d="M380 320 C 480 270, 600 290, 700 260 C 800 230, 880 250, 960 220 L960 320 Z" fill="#FFC9A0" opacity="0.55"/>
+    <path d="M460 320 C 560 296, 680 310, 780 290 C 860 276, 920 286, 960 276 L960 320 Z" fill="#F7A072" opacity="0.35"/>
+  </g>
+
+  <!-- clouds -->
+  <g fill="#fff" opacity="0.85">
+    <path d="M640 210 q10 -16 26 -8 q8 -16 28 -6 q16 -2 16 14 z"/>
+    <path d="M860 160 q8 -12 20 -6 q6 -12 22 -4 q12 -2 12 10 z"/>
+  </g>
+
+  <!-- lanterns hanging from the top edge -->
+  <g stroke="#7A4A2E" stroke-width="2">
+    <line x1="520" y1="0" x2="520" y2="40"/>
+    <line x1="600" y1="0" x2="600" y2="90"/>
+  </g>
+  <use href="#tet-hero-lantern" transform="translate(520 40) scale(0.85)"/>
+  <use href="#tet-hero-lantern" transform="translate(600 90)"/>
+
+  <!-- mai branch -->
+  <g fill="none" stroke="#6B3E26" stroke-linecap="round">
+    <path d="M960 60 C 880 70, 820 50, 760 80 C 700 110, 680 104, 640 128" stroke-width="9"/>
+    <path d="M840 62 C 820 34, 790 22, 760 20" stroke-width="5"/>
+    <path d="M720 100 C 706 136, 716 166, 698 196" stroke-width="5"/>
+    <path d="M900 64 C 900 100, 920 120, 930 150" stroke-width="4"/>
+  </g>
+  <use href="#tet-hero-mai" transform="translate(920 58) scale(1.2)"/>
+  <use href="#tet-hero-mai" transform="translate(866 70)"/>
+  <use href="#tet-hero-mai" transform="translate(808 60) scale(1.1)"/>
+  <use href="#tet-hero-mai" transform="translate(770 22) scale(0.9)"/>
+  <use href="#tet-hero-mai" transform="translate(746 88) scale(1.2)"/>
+  <use href="#tet-hero-mai" transform="translate(690 112)"/>
+  <use href="#tet-hero-mai" transform="translate(712 150) scale(0.9)"/>
+  <use href="#tet-hero-mai" transform="translate(700 194) scale(1.1)"/>
+  <use href="#tet-hero-mai" transform="translate(912 116) scale(0.9)"/>
+  <use href="#tet-hero-mai" transform="translate(932 152)"/>
+  <use href="#tet-hero-bud" transform="translate(648 124)"/>
+  <use href="#tet-hero-bud" transform="translate(798 28) rotate(30)"/>
+  <use href="#tet-hero-bud" transform="translate(842 54) rotate(-20)"/>
+  <use href="#tet-hero-bud" transform="translate(724 128) rotate(15)"/>
+
+  <!-- falling petals -->
+  <g fill="#FFD23F" opacity="0.8">
+    <ellipse cx="660" cy="250" rx="4" ry="6" transform="rotate(30 660 250)"/>
+    <ellipse cx="760" cy="226" rx="4" ry="6" transform="rotate(-20 760 226)"/>
+    <ellipse cx="560" cy="230" rx="3.5" ry="5" transform="rotate(50 560 230)"/>
+  </g>
+
+  <!-- lì xì -->
+  <use href="#tet-hero-envelope" transform="translate(842 262) rotate(-12)"/>
+  <use href="#tet-hero-envelope" transform="translate(896 270) rotate(10) scale(0.9)"/>
+</svg>

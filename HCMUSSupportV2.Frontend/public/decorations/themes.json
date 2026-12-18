@@ -1,0 +1,44 @@
+{
+  "$comment": "Seasonal/event decoration themes. One folder per theme; every folder has the same slot files. Dates are MM-DD (fixed every year) unless 'lunar' is true, in which case an admin sets the dates each year.",
+  "slots": {
+    "hero":    { "file": "hero.svg",    "viewBox": "0 0 960 320", "anchor": "top-right of the page header, behind the title row" },
+    "corner":  { "file": "corner.svg",  "viewBox": "0 0 280 280", "anchor": "bottom-left of the sidebar" },
+    "card":    { "file": "card.svg",    "viewBox": "0 0 200 120", "anchor": "bottom-right of stat cards" },
+    "motif-1": { "file": "motif-1.svg", "viewBox": "0 0 64 64",   "anchor": "free: empty states, section headers, scattered accents" },
+    "motif-2": { "file": "motif-2.svg", "viewBox": "0 0 64 64",   "anchor": "free: empty states, section headers, scattered accents" }
+  },
+  "themes": [
+    {
+      "id": "tet",
+      "name": "Tết Nguyên Đán",
+      "season": "Mùa xuân",
+      "lunar": true,
+      "window": { "from": "2027-01-27", "to": "2027-02-20", "$comment": "Mùng 1 Tết 2027 = 06/02/2027; check against the official calendar each year" },
+      "palette": { "primary": "#D7263D", "accent": "#FFD23F", "deep": "#6B3E26", "wash": "#FFE0B8" }
+    },
+    {
+      "id": "tot-nghiep",
+      "name": "Lễ tốt nghiệp",
+      "season": "Mùa hè",
+      "lunar": false,
+      "window": { "from": "06-15", "to": "08-15", "$comment": "set per ceremony schedule" },
+      "palette": { "primary": "#1A3E8C", "accent": "#E8442E", "deep": "#7A4A2E", "wash": "#E6F0FF" }
+    },
+    {
+      "id": "trung-thu",
+      "name": "Tết Trung thu",
+      "season": "Mùa thu",
+      "lunar": true,
+      "window": { "from": "2027-09-05", "to": "2027-09-16", "$comment": "Rằm tháng Tám 2027 = 15/09/2027; check each year" },
+      "palette": { "primary": "#2B2F77", "accent": "#FF8A3D", "deep": "#7A4A2E", "wash": "#E4DEFF" }
+    },
+    {
+      "id": "nha-giao",
+      "name": "Ngày Nhà giáo Việt Nam 20/11",
+      "season": "Cuối năm",
+      "lunar": false,
+      "window": { "from": "11-10", "to": "11-21" },
+      "palette": { "primary": "#E8547A", "accent": "#B9A7F2", "deep": "#3D6FE0", "wash": "#FFE6EE" }
+    }
+  ]
+}

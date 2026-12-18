@@ -8,6 +8,7 @@ import Typography from '@mui/material/Typography'
 import { Link, useLocation } from 'react-router-dom'
 import { useCurrentUser } from '../auth/authContext'
 import PngIcon from '../ui/PngIcon'
+import { Decoration } from '../ui/decorations'
 import { activeNavIndex, visibleNav } from './nav'
 
 export interface SidebarNavProps {
@@ -32,7 +33,21 @@ export default function SidebarNav({ mobile, onNavigate, onClose }: SidebarNavPr
   const active = activeNavIndex(entries, pathname)
 
   return (
-    <Box sx={{ display: 'flex', flexDirection: 'column', height: '100%', background: sidebar.gradient }}>
+    <Box sx={{ position: 'relative', display: 'flex', flexDirection: 'column', height: '100%', background: sidebar.gradient }}>
+      {/* Seasonal art in the bottom-left corner, behind the nav; dropped on short screens where rows would cover it. */}
+      <Decoration
+        slot="corner"
+        sx={{
+          position: 'absolute',
+          left: 0,
+          bottom: 0,
+          zIndex: 0,
+          width: '100%',
+          maxWidth: 280,
+          height: 'auto',
+          '@media (max-height: 760px)': { display: 'none' },
+        }}
+      />
       {mobile ? (
         <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', p: 3 }}>
           <Typography
@@ -59,7 +74,7 @@ export default function SidebarNav({ mobile, onNavigate, onClose }: SidebarNavPr
       <Box
         component="nav"
         aria-label="Điều hướng chính"
-        sx={{ flex: 1, minHeight: 0, overflowY: 'auto', py: mobile ? 2 : 0, scrollbarWidth: 'none', '&::-webkit-scrollbar': { display: 'none' } }}
+        sx={{ position: 'relative', zIndex: 1, flex: 1, minHeight: 0, overflowY: 'auto', py: mobile ? 2 : 0, scrollbarWidth: 'none', '&::-webkit-scrollbar': { display: 'none' } }}
       >
         <Box sx={{ position: 'relative' }}>
           <Box

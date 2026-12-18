@@ -9,6 +9,7 @@ import useMediaQuery from '@mui/material/useMediaQuery'
 import { useEffect, useRef, useState } from 'react'
 import { Outlet, useLocation, useMatches } from 'react-router-dom'
 import { useAuth } from '../auth/authContext'
+import { Decoration } from '../ui/decorations'
 import AccountMenu from './AccountMenu'
 import SidebarNav from './SidebarNav'
 import ViewAsBar from './ViewAsBar'
@@ -164,7 +165,23 @@ export default function AppLayout() {
             tabIndex={-1}
             sx={{ flex: 1, minHeight: 0, overflowY: 'auto', position: 'relative', zIndex: 1, outline: 'none' }}
           >
-            <Box sx={{ maxWidth: 1152, mx: 'auto', px: { xs: 2, md: 5 }, py: { xs: 2, md: 3 }, minHeight: '100%' }}>
+            {/* Seasonal banner art behind the page header; scrolls away with the content. */}
+            <Decoration
+              slot="hero"
+              sx={{
+                display: { xs: 'none', md: 'block' },
+                position: 'absolute',
+                top: 0,
+                right: 0,
+                zIndex: 0,
+                height: { md: 120, lg: 150 },
+                width: 'auto',
+                maxWidth: '60%',
+                objectFit: 'cover',
+                objectPosition: 'right top',
+              }}
+            />
+            <Box sx={{ position: 'relative', zIndex: 1, maxWidth: 1152, mx: 'auto', px: { xs: 2, md: 5 }, py: { xs: 2, md: 3 }, minHeight: '100%' }}>
               <Outlet />
             </Box>
           </Box>

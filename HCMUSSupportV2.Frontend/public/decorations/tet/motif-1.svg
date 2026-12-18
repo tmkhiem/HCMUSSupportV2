@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Tết Nguyên Đán – hoa mai</title>
+  <g transform="translate(32 33) scale(2.2)">
+    <g fill="#FFD23F" stroke="#F2A900" stroke-width="0.6">
+      <ellipse cy="-9" rx="7" ry="9.5"/>
+      <ellipse cy="-9" rx="7" ry="9.5" transform="rotate(72)"/>
+      <ellipse cy="-9" rx="7" ry="9.5" transform="rotate(144)"/>
+      <ellipse cy="-9" rx="7" ry="9.5" transform="rotate(216)"/>
+      <ellipse cy="-9" rx="7" ry="9.5" transform="rotate(288)"/>
+    </g>
+    <circle r="4.5" fill="#F28C00"/>
+    <g fill="#C0392B">
+      <circle cy="-7" r="1.1"/><circle cx="6.6" cy="-2.2" r="1.1"/><circle cx="4.1" cy="5.7" r="1.1"/>
+      <circle cx="-4.1" cy="5.7" r="1.1"/><circle cx="-6.6" cy="-2.2" r="1.1"/>
+    </g>
+  </g>
+</svg>

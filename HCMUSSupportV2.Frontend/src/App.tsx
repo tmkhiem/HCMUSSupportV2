@@ -6,6 +6,7 @@ import { createQueryClient } from './app/queryClient'
 import { routes } from './app/routes'
 import { AuthProvider } from './auth/AuthProvider'
 import { theme } from './theme'
+import { DecorationProvider } from './ui/decorations'
 
 const queryClient = createQueryClient()
 const router = createBrowserRouter(routes)
@@ -16,7 +17,9 @@ export default function App() {
       <ThemeProvider theme={theme}>
         <CssBaseline />
         <AuthProvider>
-          <RouterProvider router={router} />
+          <DecorationProvider>
+            <RouterProvider router={router} />
+          </DecorationProvider>
         </AuthProvider>
       </ThemeProvider>
     </QueryClientProvider>

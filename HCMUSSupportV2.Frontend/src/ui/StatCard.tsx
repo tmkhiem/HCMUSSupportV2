@@ -5,6 +5,7 @@ import { alpha } from '@mui/material/styles'
 import type { ReactNode } from 'react'
 import AcrylicCard from './AcrylicCard'
 import CardWatermarkIcon from './CardWatermarkIcon'
+import { Decoration, useDecorationTheme } from './decorations'
 import EmptyDash from './EmptyDash'
 import SectionLabel from './SectionLabel'
 import { isBlank } from '../lib/format'
@@ -26,6 +27,7 @@ export interface StatCardProps {
 /** Signature stat card: icon + label, big bold value, optional hint, and a faded watermark of the icon. */
 export default function StatCard({ icon, label, value, hint, onClick, emphasis, index = 0 }: StatCardProps) {
   const missing = value === null || value === undefined || isBlank(value)
+  const seasonal = useDecorationTheme() !== null
   return (
     <AcrylicCard
       index={index}
@@ -39,7 +41,12 @@ export default function StatCard({ icon, label, value, hint, onClick, emphasis, 
         }),
       }}
     >
-      <CardWatermarkIcon icon={icon} />
+      {/* A seasonal accent replaces the icon watermark while a theme is active. */}
+      {seasonal ? (
+        <Decoration slot="card" sx={{ position: 'absolute', right: 0, bottom: 0, zIndex: 0, height: '70%', maxHeight: 96, width: 'auto' }} />
+      ) : (
+        <CardWatermarkIcon icon={icon} />
+      )}
       <Box sx={{ position: 'relative', zIndex: 1 }}>
         <Stack direction="row" spacing={1.5} sx={{ alignItems: 'center', mb: 1, minWidth: 0 }}>
           {icon}

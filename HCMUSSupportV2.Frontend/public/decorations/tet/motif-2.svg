@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Tết Nguyên Đán – đèn lồng</title>
+  <g transform="translate(32 2) scale(0.5)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#7A4A2E" stroke-width="3"/>
+    <rect x="-14" y="8" width="28" height="8" rx="2" fill="#F4B400"/>
+    <ellipse cy="46" rx="34" ry="32" fill="#D7263D"/>
+    <g fill="none" stroke="#A51C30" stroke-width="2.5">
+      <ellipse cy="46" rx="20" ry="32"/>
+      <ellipse cy="46" rx="7" ry="32"/>
+    </g>
+    <ellipse cx="-16" cy="36" rx="5" ry="12" fill="#fff" opacity="0.25"/>
+    <rect x="-14" y="76" width="28" height="8" rx="2" fill="#F4B400"/>
+    <circle cy="90" r="4" fill="#F4B400"/>
+    <g stroke="#F4B400" stroke-width="3" stroke-linecap="round">
+      <line x1="-5" y1="92" x2="-7" y2="118"/>
+      <line x1="0" y1="93" x2="0" y2="120"/>
+      <line x1="5" y1="92" x2="7" y2="118"/>
+    </g>
+  </g>
+</svg>

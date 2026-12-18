@@ -1,0 +1,5 @@
+export { default as Decoration } from './Decoration'
+export type { DecorationProps } from './Decoration'
+export { default as DecorationProvider } from './DecorationProvider'
+export { useDecorationTheme } from './decorationContext'
+export type { DecorationSlot, DecorationTheme } from './seasonalTheme'

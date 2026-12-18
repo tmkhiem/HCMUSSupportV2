@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Seasonal decorations – preview</title>
+<style>
+  body { margin: 0; padding: 24px; font-family: system-ui, sans-serif; background: #EEF2F8; color: #1B2440; }
+  h1 { font-size: 20px; margin: 0 0 16px; }
+  .theme { margin-bottom: 32px; }
+  .theme h2 { font-size: 16px; margin: 0 0 8px; }
+  .shell { display: grid; grid-template-columns: 220px 1fr; height: 520px; background: #F2F6FC; border-radius: 16px; overflow: hidden; box-shadow: 0 2px 12px #0001; }
+  .side { position: relative; background: #fff; padding: 20px; }
+  .side .item { height: 14px; background: #E3E9F4; border-radius: 6px; margin: 14px 0; width: 70%; }
+  .side img { position: absolute; left: 0; bottom: 0; width: 220px; }
+  .main { padding: 20px; display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+  .header { position: relative; height: 200px; }
+  .header img { position: absolute; right: 0; top: 0; height: 100%; }
+  .header .title { position: relative; font-size: 28px; font-weight: 700; max-width: 360px; padding-top: 40px; }
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .card { position: relative; height: 110px; background: #fff; border-radius: 14px; overflow: hidden; padding: 14px; }
+  .card b { font-size: 30px; position: relative; }
+  .card img { position: absolute; right: 0; bottom: 0; height: 90px; }
+  .motifs { display: flex; gap: 16px; align-items: center; }
+  .motifs img { background: #fff; border-radius: 10px; padding: 6px; }
+</style>
+</head>
+<body>
+<h1>Seasonal decorations – each theme in its slots</h1>
+<div id="root"></div>
+<script>
+  const themes = [
+    ['tet', 'Tết Nguyên Đán'],
+    ['tot-nghiep', 'Lễ tốt nghiệp'],
+    ['trung-thu', 'Tết Trung thu'],
+    ['nha-giao', 'Ngày Nhà giáo Việt Nam 20/11'],
+  ]
+  document.getElementById('root').innerHTML = themes.map(([id, name]) => `
+    <section class="theme">
+      <h2>${name} <small>(${id}/)</small></h2>
+      <div class="shell">
+        <aside class="side"><div class="item"></div><div class="item"></div><div class="item"></div><div class="item"></div>
+          <img src="${id}/corner.svg" alt=""></aside>
+        <main class="main">
+          <div class="header"><img src="${id}/hero.svg" alt=""><div class="title">Xin chào, Nguyễn Thị Mai</div></div>
+          <div class="cards">${[128, 54, 312].map(n => `<div class="card">Thông báo<br><b>${n}</b><img src="${id}/card.svg" alt=""></div>`).join('')}</div>
+          <div class="motifs">
+            <img src="${id}/motif-1.svg" width="64" alt=""><img src="${id}/motif-2.svg" width="64" alt="">
+            <img src="${id}/motif-1.svg" width="24" alt=""><img src="${id}/motif-2.svg" width="24" alt="">
+          </div>
+        </main>
+      </div>
+    </section>`).join('')
+</script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Trung thu – đèn ông sao</title>
+  <g transform="translate(32 30) scale(0.62)">
+    <polygon points="0,-46 12.2,-16.7 43.7,-14.2 19.7,6.4 27,37.2 0,20.7 -27,37.2 -19.7,6.4 -43.7,-14.2 -12.2,-16.7" fill="#FF8A3D" stroke="#E8442E" stroke-width="4" stroke-linejoin="round"/>
+    <polygon points="0,-46 12.2,-16.7 43.7,-14.2 19.7,6.4 27,37.2 0,20.7 -27,37.2 -19.7,6.4 -43.7,-14.2 -12.2,-16.7" transform="scale(0.55)" fill="#FFC24B"/>
+    <g stroke="#E8442E" stroke-width="3.5" stroke-linecap="round">
+      <line x1="27" y1="37" x2="29" y2="52"/><line x1="-27" y1="37" x2="-29" y2="52"/>
+    </g>
+  </g>
+</svg>

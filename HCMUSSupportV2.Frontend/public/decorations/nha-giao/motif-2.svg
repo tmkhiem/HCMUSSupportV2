@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Ngày Nhà giáo – sách mở</title>
+  <path d="M2 24 C 14 18, 24 18, 32 24 C 40 18, 50 18, 62 24 L62 52 L2 52 Z" fill="#3D6FE0"/>
+  <path d="M5 20 C 15 14, 25 14, 32 20 L32 48 C 25 42, 15 42, 5 47 Z" fill="#fff" stroke="#2F5BC2" stroke-width="1.5"/>
+  <path d="M32 20 C 39 14, 49 14, 59 20 L59 47 C 49 42, 39 42, 32 48 Z" fill="#fff" stroke="#2F5BC2" stroke-width="1.5"/>
+  <g fill="none" stroke="#C9D6F5" stroke-width="1.8" stroke-linecap="round">
+    <path d="M10 25 C 16 22, 22 22, 28 25"/><path d="M10 32 C 16 29, 22 29, 28 32"/><path d="M10 39 C 16 36, 22 36, 28 39"/>
+    <path d="M36 25 C 42 22, 48 22, 54 25"/><path d="M36 32 C 42 29, 48 29, 54 32"/>
+  </g>
+  <path d="M50 12 C 44 8, 45 3, 48 3 C 49 3, 50 4, 50 5 C 50 4, 51 3, 52 3 C 55 3, 56 8, 50 12 Z" fill="#E8547A"/>
+</svg>

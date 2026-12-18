@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Lễ tốt nghiệp – hoa phượng</title>
+  <g transform="translate(32 34) scale(2.4)">
+    <g fill="#E8442E">
+      <ellipse cy="-7" rx="5" ry="7.5" transform="rotate(72)"/>
+      <ellipse cy="-7" rx="5" ry="7.5" transform="rotate(144)"/>
+      <ellipse cy="-7" rx="5" ry="7.5" transform="rotate(216)"/>
+      <ellipse cy="-7" rx="5" ry="7.5" transform="rotate(288)"/>
+    </g>
+    <ellipse cy="-7" rx="5" ry="7.5" fill="#FFE3B0"/>
+    <path d="M0 -2 L0 -12 M-2 -4 L-3 -10 M2 -4 L3 -10" stroke="#E8442E" stroke-width="0.6"/>
+    <circle r="2" fill="#FFC24B"/>
+    <g stroke="#B32A18" stroke-width="0.5"><line x1="0" y1="0" x2="4" y2="-3"/><line x1="0" y1="0" x2="-4" y2="-3"/></g>
+  </g>
+</svg>

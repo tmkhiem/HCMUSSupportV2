@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320">
+  <title>Ngày Nhà giáo Việt Nam 20/11 – hero</title>
+  <defs>
+    <linearGradient id="ng-hero-fade" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.4" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="ng-hero-mask"><rect width="960" height="320" fill="url(#ng-hero-fade)"/></mask>
+    <linearGradient id="ng-hero-sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE6EE"/>
+      <stop offset="1" stop-color="#EDE4FF"/>
+    </linearGradient>
+    <g id="ng-hero-rose">
+      <circle r="18" fill="#E8547A"/>
+      <path d="M0 -2 a4 4 0 1 1 -4 4 a8 8 0 1 1 8 -8 a12 12 0 1 1 -12 12" fill="none" stroke="#C23A62" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <path id="ng-hero-tulip" d="M0 0 C -13 -6, -13 -28, -7 -34 L0 -25 L7 -34 C 13 -28, 13 -6, 0 0 Z"/>
+    <ellipse id="ng-hero-leaf" rx="7" ry="18" fill="#5DBB7A"/>
+    <path id="ng-hero-heart" d="M0 6 C -10 -2, -8 -10, -3 -10 C -1 -10, 0 -8, 0 -7 C 0 -8, 1 -10, 3 -10 C 8 -10, 10 -2, 0 6 Z"/>
+  </defs>
+
+  <g mask="url(#ng-hero-mask)">
+    <path d="M300 320 C 340 200, 420 120, 560 90 C 680 60, 760 0, 960 0 L960 320 Z" fill="url(#ng-hero-sky)"/>
+    <circle cx="800" cy="120" r="100" fill="#FFD3E0" opacity="0.5"/>
+    <path d="M380 320 C 480 280, 600 296, 700 272 C 800 250, 880 264, 960 244 L960 320 Z" fill="#E1D6FF" opacity="0.7"/>
+  </g>
+
+  <!-- open book -->
+  <path d="M590 256 C 640 236, 690 238, 720 258 C 750 238, 800 236, 850 256 L850 304 L590 304 Z" fill="#3D6FE0"/>
+  <path d="M600 250 C 640 230, 690 232, 720 250 L720 300 C 690 282, 640 280, 600 298 Z" fill="#fff" stroke="#2F5BC2" stroke-width="2"/>
+  <path d="M720 250 C 750 232, 800 230, 840 250 L840 298 C 800 280, 750 282, 720 300 Z" fill="#fff" stroke="#2F5BC2" stroke-width="2"/>
+  <g fill="none" stroke="#C9D6F5" stroke-width="2" stroke-linecap="round">
+    <path d="M620 260 C 650 248, 680 248, 704 258"/><path d="M620 272 C 650 260, 680 260, 704 270"/><path d="M620 284 C 650 272, 680 272, 704 282"/>
+    <path d="M736 258 C 760 248, 790 248, 820 260"/><path d="M736 270 C 760 260, 790 260, 820 272"/>
+  </g>
+
+  <!-- bouquet -->
+  <g stroke="#3F8F58" stroke-width="3" stroke-linecap="round">
+    <line x1="880" y1="250" x2="840" y2="120"/><line x1="880" y1="250" x2="878" y2="100"/>
+    <line x1="880" y1="250" x2="916" y2="118"/><line x1="880" y1="250" x2="858" y2="150"/><line x1="880" y1="250" x2="904" y2="152"/>
+  </g>
+  <use href="#ng-hero-leaf" transform="translate(830 170) rotate(-40)"/>
+  <use href="#ng-hero-leaf" transform="translate(930 168) rotate(40)"/>
+  <use href="#ng-hero-leaf" transform="translate(866 196) rotate(-15) scale(0.8)"/>
+  <use href="#ng-hero-rose" transform="translate(840 118)"/>
+  <use href="#ng-hero-rose" transform="translate(904 150) scale(0.85)"/>
+  <use href="#ng-hero-tulip" transform="translate(878 104)" fill="#FF8FB1"/>
+  <use href="#ng-hero-tulip" transform="translate(916 120) scale(0.9)" fill="#B9A7F2"/>
+  <use href="#ng-hero-tulip" transform="translate(858 154) scale(0.85)" fill="#FFB86B"/>
+  <g fill="#fff" stroke="#E1D6FF" stroke-width="1">
+    <circle cx="862" cy="96" r="4"/><circle cx="896" cy="92" r="3.5"/><circle cx="934" cy="140" r="4"/><circle cx="824" cy="146" r="3.5"/>
+  </g>
+  <polygon points="838,198 922,198 880,300" fill="#F9B9CB" stroke="#E8547A" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="860,198 880,198 880,300" fill="#fff" opacity="0.35"/>
+  <g fill="#E8547A">
+    <path d="M880 236 C 864 222, 852 232, 860 242 Z"/><path d="M880 236 C 896 222, 908 232, 900 242 Z"/>
+    <path d="M880 236 L870 264 L876 262 Z"/><path d="M880 236 L892 264 L886 262 Z"/>
+    <circle cx="880" cy="236" r="5"/>
+  </g>
+
+  <!-- pencil -->
+  <g transform="translate(640 226) rotate(-18)">
+    <rect x="0" y="-6" width="90" height="12" fill="#FFC24B"/>
+    <rect x="-10" y="-6" width="10" height="12" fill="#B9A7F2"/>
+    <polygon points="90,-6 106,0 90,6" fill="#F6D7B0"/>
+    <polygon points="101,-2 106,0 101,2" fill="#3A3A3A"/>
+  </g>
+
+  <!-- hearts & petals -->
+  <use href="#ng-hero-heart" transform="translate(620 110)" fill="#FF8FB1"/>
+  <use href="#ng-hero-heart" transform="translate(700 60) scale(0.8)" fill="#E8547A"/>
+  <use href="#ng-hero-heart" transform="translate(780 180) scale(0.7)" fill="#B9A7F2"/>
+  <g fill="#FF8FB1" opacity="0.8">
+    <ellipse cx="560" cy="200" rx="4" ry="6" transform="rotate(30 560 200)"/>
+    <ellipse cx="760" cy="40" rx="4" ry="6" transform="rotate(-30 760 40)"/>
+    <ellipse cx="940" cy="40" rx="3.5" ry="5" transform="rotate(20 940 40)"/>
+  </g>
+</svg>
