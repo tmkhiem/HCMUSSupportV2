@@ -2,24 +2,21 @@ import { useQuery } from '@tanstack/react-query'
 import { useState } from 'react'
 import type { ReactNode } from 'react'
 import { DecorationContext } from './decorationContext'
-import { manifestUrl, pickTheme, readOverride } from './seasonalTheme'
-import type { DecorationManifest } from './seasonalTheme'
-
-async function fetchManifest(): Promise<DecorationManifest> {
-  const res = await fetch(manifestUrl())
-  if (!res.ok) throw new Error(`decorations manifest: ${res.status}`)
-  return (await res.json()) as DecorationManifest
-}
+import { manifestQuery, siteModeQuery } from './decorationQueries'
+import { effectiveOverride, pickTheme, readOverride } from './seasonalTheme'
 
 /**
- * Loads `public/decorations/themes.json` once and provides the theme for today. Decorations are optional: a missing
- * or broken manifest simply means no theme.
+ * Provides the theme to show: a `?decor=` preview for this tab first, then the admin's choice (Quản trị → Trang trí),
+ * then the calendar in `public/decorations/themes.json`. Decorations are optional: a missing manifest shows nothing,
+ * and a failed setting read counts as `auto`.
  */
 export default function DecorationProvider({ children }: { children: ReactNode }) {
-  const { data } = useQuery({ queryKey: ['decorations', 'manifest'], queryFn: fetchManifest, staleTime: Infinity, retry: false })
-  // Read the date and the ?decor= override once per page load, not on every render.
+  const manifest = useQuery(manifestQuery)
+  const siteMode = useQuery(siteModeQuery)
+  // Read the date and the ?decor= preview once per page load, not on every render.
   const [today] = useState(() => new Date())
-  const [override] = useState(() => readOverride())
-  const theme = pickTheme(data, today, override)
+  const [preview] = useState(() => readOverride())
+  // Wait for the admin's choice so a calendar theme never flashes before an "off" or a fixed theme.
+  const theme = siteMode.isPending ? null : pickTheme(manifest.data, today, effectiveOverride(preview, siteMode.data))
   return <DecorationContext.Provider value={theme}>{children}</DecorationContext.Provider>
 }

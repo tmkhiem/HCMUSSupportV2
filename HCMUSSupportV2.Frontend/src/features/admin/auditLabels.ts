@@ -21,6 +21,7 @@ const LABELS: Record<string, string> = {
   'apiclient.created': 'Tạo API client',
   'apiclient.revoked': 'Thu hồi API client',
   'profile.sensitive_reveal': 'Xem thông tin nhạy cảm',
+  'site.decoration_changed': 'Đổi trang trí theo mùa',
 }
 
 export function actionLabel(action: string | null | undefined): string {

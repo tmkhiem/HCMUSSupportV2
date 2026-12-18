@@ -1,4 +1,4 @@
-import { AuthClient, ManageEmployeesClient, MeClient, NotificationsClient, SystemClient, TagsClient } from './generated-client'
+import { AuthClient, DecorationClient, ManageEmployeesClient, MeClient, NotificationsClient, SystemClient, TagsClient } from './generated-client'
 import { clientFetch } from './http'
 
 /** Typed NSwag clients. They share `clientFetch`: cookies, `X-XSRF-TOKEN`, ProblemDetails -> `ApiError`, 401 handler. */
@@ -11,3 +11,5 @@ export const tagsClient = new TagsClient(undefined, clientFetch)
 export const meClient = new MeClient(undefined, clientFetch)
 /** Nhân sự & email (D14c, editor). */
 export const manageEmployeesClient = new ManageEmployeesClient(undefined, clientFetch)
+/** Seasonal decoration mode: anyone reads it, admins change it (Quản trị → Trang trí). */
+export const decorationClient = new DecorationClient(undefined, clientFetch)

@@ -6,7 +6,7 @@ import PageState from '../PageState'
 import StatCard from '../StatCard'
 import Decoration from './Decoration'
 import { DecorationContext } from './decorationContext'
-import { decorationUrl, inWindow, pickTheme, readOverride } from './seasonalTheme'
+import { decorationUrl, effectiveOverride, inWindow, pickTheme, readOverride } from './seasonalTheme'
 import type { DecorationManifest, DecorationTheme } from './seasonalTheme'
 
 const day = (y: number, m: number, d: number) => new Date(y, m - 1, d, 12)
@@ -66,6 +66,16 @@ describe('pickTheme', () => {
 
   it('treats a missing manifest as no theme', () => {
     expect(pickTheme(undefined, day(2026, 11, 20))).toBeNull()
+  })
+})
+
+describe('effectiveOverride', () => {
+  it('lets the tab preview win, then the admin mode; auto means the calendar and off means none', () => {
+    expect(effectiveOverride('tet', 'off')).toBe('tet')
+    expect(effectiveOverride(null, 'off')).toBe('none')
+    expect(effectiveOverride(null, 'trung-thu')).toBe('trung-thu')
+    expect(effectiveOverride(null, 'auto')).toBeNull()
+    expect(effectiveOverride(undefined, undefined)).toBeNull()
   })
 })
 

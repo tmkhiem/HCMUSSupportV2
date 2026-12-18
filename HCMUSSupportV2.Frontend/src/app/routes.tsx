@@ -119,6 +119,7 @@ export const routes: RouteObject[] = [
           page('sync', 'Đồng bộ', () => import('../features/admin/SyncPage')),
           page('datasets', 'Dữ liệu', () => import('../features/admin/DatasetsPage')),
           page('api-clients', 'API clients', () => import('../features/admin/ApiClientsPage')),
+          page('decorations', 'Trang trí', () => import('../features/admin/DecorationsPage')),
         ],
       },
 

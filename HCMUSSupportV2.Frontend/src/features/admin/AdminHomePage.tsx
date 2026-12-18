@@ -34,6 +34,7 @@ const QUICK_ACTIONS: QuickAction[] = [
   { to: '/admin/sync', title: 'Đồng bộ', text: 'Lịch sử đồng bộ HRM và các vấn đề cần xử lý', icon: <PngIcon name="sync" size={24} /> },
   { to: '/admin/datasets', title: 'Dữ liệu', text: 'Nhập dữ liệu giảng dạy, đề tài và bài báo từ Excel', icon: <PngIcon name="table-chart" size={24} /> },
   { to: '/admin/api-clients', title: 'API clients', text: 'Tạo và thu hồi khóa truy cập cho công cụ Sync', icon: <PngIcon name="key" size={24} /> },
+  { to: '/admin/decorations', title: 'Trang trí', text: 'Trang trí theo mùa: tự động theo lịch, tắt hoặc chọn chủ đề', icon: <PngIcon name="image" size={24} /> },
 ]
 
 function tileValue(t: DashboardTile): string {

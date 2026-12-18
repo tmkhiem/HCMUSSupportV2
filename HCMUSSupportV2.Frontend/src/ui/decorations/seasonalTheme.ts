@@ -70,6 +70,16 @@ export function pickTheme(
   return themes.find((t) => inWindow(t.window, today)) ?? null
 }
 
+/**
+ * Combines the per-tab `?decor=` preview with the admin's site-wide mode into the `override` for {@link pickTheme}.
+ * The preview wins; site mode `auto` (or unknown/missing) means the calendar, `off` means none.
+ */
+export function effectiveOverride(preview: string | null | undefined, siteMode: string | null | undefined): string | null {
+  if (preview) return preview
+  if (!siteMode || siteMode === 'auto') return null
+  return siteMode === 'off' ? 'none' : siteMode
+}
+
 const base = () => `${import.meta.env.BASE_URL}decorations/`
 
 export const manifestUrl = () => `${base()}themes.json?v=${__DECORATIONS_VERSION__}`
